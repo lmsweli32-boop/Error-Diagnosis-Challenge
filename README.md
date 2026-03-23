@@ -13,8 +13,6 @@ This means the program is trying to access an index in a list that doesn’t exi
 In simple terms:
 The code is going “one step too far” in the list.
 
----
-
 ## **Root Cause**
 
 The issue is in this line:
@@ -33,7 +31,6 @@ Example:
 * But the loop runs: `0, 1, 2, 3` ❌
 * Index `3` does not exist → error
 
----
 
 ## **Solution**
 
@@ -75,7 +72,6 @@ for i, item in enumerate(items):
   ```
 * Off-by-one errors are very common in loops, especially when using `+1` or `<=`
 
----
 
 # **Reflection**
 
